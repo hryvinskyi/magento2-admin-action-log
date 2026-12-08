@@ -17,6 +17,13 @@
     padding-right: 4.5rem;
 }
 
+/* A setting with a help tooltip: the admin theme floats the 2.2rem tooltip right of the control and pulls it 2.8rem
+   into the cell's right padding. The padding grows so the tooltip ends 0.8rem left of the button, which takes the
+   last 3.7rem of the cell. */
+.accordion .config td.value.with-tooltip:has(.config-history) {
+    padding-right: 7.3rem;
+}
+
 .config-history {
     position: absolute;
     top: 2.2rem;
