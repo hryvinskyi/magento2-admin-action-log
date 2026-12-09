@@ -2,7 +2,7 @@
     "name": "hryvinskyi/magento2-admin-action-log",
     "description": "Records admin requests and entity changes (before and after, per field) into the activity log journal",
     "type": "magento2-module",
-    "version": "1.5.1",
+    "version": "1.5.2",
     "license": "MIT",
     "authors": [
         {
@@ -36,6 +36,9 @@
     },
     "require-dev": {
         "magento/module-usps": "*"
+    },
+    "suggest": {
+        "hryvinskyi/magento2-admin-action-log-inventory": "Records per-source stock, the quantity and status of each source item, as product changes"
     },
     "autoload": {
         "files": [
