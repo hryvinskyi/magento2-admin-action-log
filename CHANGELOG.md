@@ -5,6 +5,16 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.6.0] - 2026-12-16
+
+### Changed
+- The search page's example queries use ActivityLog's shared example class instead of a copy of their own. Requires
+  ActivityLog 1.6.
+
+### Removed
+- `Model\Search\Example\ConfiguredExample`. A module that declares an example as a virtual type of it now uses
+  `Hryvinskyi\ActivityLog\Model\Search\Example\ConfiguredExample`, which takes the same arguments.
+
 ## [1.5.2] - 2026-12-09
 
 ### Added

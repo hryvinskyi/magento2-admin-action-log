@@ -1640,7 +1640,7 @@
             </argument>
         </arguments>
     </type>
-    <virtualType name="Hryvinskyi\AdminActionLog\Model\Search\Example\PriceChanges" type="Hryvinskyi\AdminActionLog\Model\Search\Example\ConfiguredExample">
+    <virtualType name="Hryvinskyi\AdminActionLog\Model\Search\Example\PriceChanges" type="Hryvinskyi\ActivityLog\Model\Search\Example\ConfiguredExample">
         <arguments>
             <argument name="title" xsi:type="string" translate="true">Who changed product prices</argument>
             <argument name="chips" xsi:type="array">
@@ -1656,7 +1656,7 @@
             <argument name="preset" xsi:type="string">30d</argument>
         </arguments>
     </virtualType>
-    <virtualType name="Hryvinskyi\AdminActionLog\Model\Search\Example\SettingsChanged" type="Hryvinskyi\AdminActionLog\Model\Search\Example\ConfiguredExample">
+    <virtualType name="Hryvinskyi\AdminActionLog\Model\Search\Example\SettingsChanged" type="Hryvinskyi\ActivityLog\Model\Search\Example\ConfiguredExample">
         <arguments>
             <argument name="title" xsi:type="string" translate="true">Settings changed this week</argument>
             <argument name="chips" xsi:type="array">
@@ -1668,7 +1668,7 @@
             <argument name="preset" xsi:type="string">7d</argument>
         </arguments>
     </virtualType>
-    <virtualType name="Hryvinskyi\AdminActionLog\Model\Search\Example\BlocksWithLinks" type="Hryvinskyi\AdminActionLog\Model\Search\Example\ConfiguredExample">
+    <virtualType name="Hryvinskyi\AdminActionLog\Model\Search\Example\BlocksWithLinks" type="Hryvinskyi\ActivityLog\Model\Search\Example\ConfiguredExample">
         <arguments>
             <argument name="title" xsi:type="string" translate="true">CMS blocks whose content holds a link</argument>
             <argument name="chips" xsi:type="array">
@@ -1684,7 +1684,7 @@
             <argument name="preset" xsi:type="string">30d</argument>
         </arguments>
     </virtualType>
-    <virtualType name="Hryvinskyi\AdminActionLog\Model\Search\Example\CustomersToday" type="Hryvinskyi\AdminActionLog\Model\Search\Example\ConfiguredExample">
+    <virtualType name="Hryvinskyi\AdminActionLog\Model\Search\Example\CustomersToday" type="Hryvinskyi\ActivityLog\Model\Search\Example\ConfiguredExample">
         <arguments>
             <argument name="title" xsi:type="string" translate="true">Customer accounts changed today</argument>
             <argument name="chips" xsi:type="array">

@@ -232,8 +232,8 @@ These are the stable extension points other modules build on. Their names and co
 
 ## Requirements
 - Magento 2.4 with PHP 8.1 or later
-- [`hryvinskyi/magento2-activity-log`](https://github.com/hryvinskyi/magento2-activity-log) ^1.3
-- `hryvinskyi/magento2-base` ^2.3
+- [`hryvinskyi/magento2-activity-log`](https://github.com/hryvinskyi/magento2-activity-log) ^1.6
+- `hryvinskyi/magento2-base` ^2.3 or ^3.0
 - `hryvinskyi/magento2-configuration-fields` ^1.1
 
 ## Installation
